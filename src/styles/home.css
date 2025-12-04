@@ -1,0 +1,37 @@
+.home-container {
+  padding: 24px;
+  text-align: center;
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: -25px;
+  flex-wrap: wrap;
+}
+
+
+.card-producto,
+.card-container .card {
+  border: 2px solid #fffaf5;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: rgb(255, 254, 254);
+  
+}
+
+.card-producto,
+.card-container .card p {
+  font-size: 18px;
+  margin: 12px 0;
+  font-family:'Times New Roman', Times, serif;
+  color: #4A4A4A;
+}
+
+.card-container .card h2 {
+  color:#4A4A4A;
+  font-size: 42px;
+  font-weight: 700;
+}

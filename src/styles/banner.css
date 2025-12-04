@@ -1,0 +1,14 @@
+.banner {
+  width: 130%;
+  max-width: 650px;
+  margin: 50px auto 50px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

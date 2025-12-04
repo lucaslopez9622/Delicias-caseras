@@ -1,0 +1,21 @@
+.card {
+  background:#ffffff;
+  padding: 35px;
+  border-radius: 10px;
+  border: 1.5px solid #f4f0ec;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  flex: 1;
+  
+}
+
+.card h2 {
+  font-size: 3rem;
+  color: #1d1d1d;
+  margin: 0;
+}
+
+.card p {
+  margin: 8px 0 0;
+  color: #1d1d1d;
+}
