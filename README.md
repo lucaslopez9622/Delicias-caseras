@@ -1,16 +1,26 @@
-<<<<<<< HEAD
-# React + Vite
+Delicias-caseras
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+El proyecto está orientado a un emprendimiento de panadería y permite administrar productos, controlar ventas y gestionar fechas de vencimiento.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚙️Funcionalidades del proyecto
 
-## Expanding the ESLint configuration
+Gestión de productos: puede agregar nuevos productos, editarlos, eliminarlos.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Delicias-Caseras
->>>>>>> 385e50df9156077baa60f93668803809ed0f814e
+Control de inventario: se visualizan todos los productos cargados y sus detalles.
+
+Fechas de vencimiento: el sistema muestra cuántos productos están próximos a vencer.
+
+Ventas: ver el listado completo, registrar y programar ventas.
+
+Panel de resumen: en la página principal se muestran total de productos, ventas del día, productos por vencer y ventas programadas.
+
+⚙️Arquitectura del proyecto
+
+Frontend: desarrollado en React, Node js.
+
+React Router para manejar las páginas de Home, Productos y Ventas.
+
+Base de datos: Firebase.
+
+Integración: React se comunica con Firebase mediante los SDKs de firestore.
